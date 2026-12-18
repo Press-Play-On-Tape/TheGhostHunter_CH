@@ -1,0 +1,16 @@
+{
+  "id": "the-ghost-hunter",
+  "title": "THE GHOST HUNTER",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "A first person Pac-Man. Run the maze eating every pellet while Blinky, Pinky, Inky and Clyde hunt you down, until a power pill turns the tables.",
+  "genre": "Maze",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "UP / DOWN", "action": "Run forward / back up"},
+    {"control": "LEFT / RIGHT", "action": "Turn a quarter turn (held while running: at the next opening)"},
+    {"control": "A + LEFT / RIGHT", "action": "Step sideways"},
+    {"control": "B", "action": "Hold for the whole maze; on the title: sound and warning arrows"},
+    {"control": "START", "action": "Hold 3 s: back to the game menu"}
+  ]
+}
